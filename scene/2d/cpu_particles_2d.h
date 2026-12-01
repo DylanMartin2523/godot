@@ -328,6 +328,7 @@ public:
 	PackedStringArray get_configuration_warnings() const override;
 
 	void restart(bool p_keep_seed = false);
+	void shift_particles(const Vector2 &p_offset);
 
 	void convert_from_particles(Node *p_particles);
 

@@ -95,6 +95,13 @@
 				Enables or disables the given particle flag.
 			</description>
 		</method>
+		<method name="shift_particles">
+			<return type="void" />
+			<param index="0" name="offset" type="Vector2" />
+			<description>
+				Moves every live particle by [param offset] in global space, keeping its velocity, age and color. Use it when the world under an emitter with [member local_coords] disabled is translated as a whole (for example a floating-origin shift), so particles already emitted stay where they were relative to the world. Does nothing when [member local_coords] is enabled.
+			</description>
+		</method>
 	</methods>
 	<members>
 		<member name="amount" type="int" setter="set_amount" getter="get_amount" default="8">
